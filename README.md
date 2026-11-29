@@ -71,7 +71,7 @@ The following tools and directory structure are required for the development of 
 * **QGIS**: from the menu _Settings / General / Override System Locale_, set _User interface translation_ as _American English_ and _Locale (number, date and currency formats)_ as _English United States (en_US)_
 
 
-## :large_blue_circle:Module 1: Geographic Information Systems
+## :large_blue_circle:Module 1. Geographic Information Systems
 
 A Geographic Information System (GIS) is a digital framework used to capture, store, analyze, and visualize spatial data. In hydrology and hydraulics, GIS acts as the spatial engine of water management. It maps terrain and landscape characteristics to calculate how water moves across a landscape.
 
@@ -87,7 +87,7 @@ A Geographic Information System (GIS) is a digital framework used to capture, st
 | 1.7. Hydrometeorological stations                                       | A hydrometeorological station is a specialized facility equipped with instruments to measure and record both atmospheric weather conditions and water-related (hydrological) parameters. They bridge the gap between meteorology and hydrology by tracking how weather events impact water resources, such as river levels, rainfall, and soil moisture<br/><br/>https://github.com/rcfdtools/R.IAMB/blob/main/activity/CNEStation/Readme.md                                                                                                                                                                                                                     |       1.5        |
 
 
-## :large_blue_circle:Module 2: Computational Hydrology
+## :large_blue_circle:Module 2. Computational Hydrology
 
 Hydrology focuses on the Earth's water cycle. It deals with the occurrence, distribution, and movement of water across the globe, including rainfall, evaporation, and groundwater flow. 
 
@@ -102,7 +102,7 @@ Hydrology focuses on the Earth's water cycle. It deals with the occurrence, dist
 | 2.7. Long-term hydrological water balance with ERA5 data                                 | The long-term hydrological balance is the mathematical equilibrium between water inputs (e.g., precipitation) and outputs (e.g., evapotranspiration, runoff) within a specific geographic area over a multi-year period. Averaging these fluctuations over time means the net change in water storage essentially becomes zero, helping assess regional water availability. The fundamental equation governing this equilibrium over a long period (where the change in storage (_ΔS = 0_) is: _Precipitation (P) = Evapotranspiration (E) + Runoff (R)_<br/><br/>https://github.com/rcfdtools/R.LTWB/blob/main/README.md                                                                                                                                                                                    |       1.5        |
 
 
-## :large_blue_circle:Module 3: Computational Hydraulics
+## :large_blue_circle:Module 3. Computational Hydraulics
 
 Hydraulics focuses on the mechanical properties and physical flow of water. It applies fluid mechanics to engineer practical systems like pipes, pumps, river channels, dams, and stormwater networks. 
 
