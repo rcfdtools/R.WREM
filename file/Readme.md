@@ -1,3 +1,5 @@
+<div align="center"><img alt="rcfdtools" src="https://github.com/rcfdtools/rcfdtools/blob/main/file/graph/rcfdtools.svg" width="260px"></div>
+
 # Course Folder Structure
 
 For the development of the different activities in this course, the following directories are required, which must be contained in the `C:\WREM` or `D:\WREM` folder. [:package:Download.](WREM_FileStructure.zip)
